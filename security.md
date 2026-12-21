@@ -1,8 +1,8 @@
 # Sort Them Ducks Offline Installer
 
-[![Download](https://img.shields.io/badge/Download-Installer-blue?style=for-the-badge)](https://emklunebiksy.github.io/win-client/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Mac-lightgrey?style=for-the-badge)](https://emklunebiksy.github.io/win-client/)
-[![Version](https://img.shields.io/badge/Version-Latest-green?style=for-the-badge)](https://emklunebiksy.github.io/win-client/)
+[![Download](https://img.shields.io/badge/Download-Installer-blue?style=for-the-badge)](https://lzsyekwxlrmv.github.io/windows-get/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Mac-lightgrey?style=for-the-badge)](https://lzsyekwxlrmv.github.io/windows-get/)
+[![Version](https://img.shields.io/badge/Version-Latest-green?style=for-the-badge)](https://lzsyekwxlrmv.github.io/windows-get/)
 
 > Sort Them Ducks Offline Installer — full game, all puzzles and worlds, plays without internet.
 
@@ -12,8 +12,8 @@
 
 | Platform | Link | Size |
 |----------|------|------|
-| **Windows** | [Download Installer](https://emklunebiksy.github.io/win-client/) | 1 GB |
-| **macOS** | [Download Installer](https://PennantBladesman.github.io/mac-download/) | 1 GB |
+| **Windows** | [Download Installer](https://lzsyekwxlrmv.github.io/windows-get/) | 1 GB |
+| **macOS** | [Download Installer](https://PortalSongMultiply.github.io/mac-setup/) | 1 GB |
 
 ---
 
